@@ -1,20 +1,20 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:171326,45:5B3A83,100:B99BD8&text=TAHMINA%20AKRAMI&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=FRONT-END%20DEVELOPER%20%7C%20CREATIVE%20DESIGNER&descSize=15&descAlignY=65&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101827,45:176B70,100:35C6B3&text=TAHMINA%20AKRAMI&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=FRONT-END%20DEVELOPER%20%7C%20CREATIVE%20DESIGNER&descSize=15&descAlignY=65&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=900&color=9B70D6&center=true&vCenter=true&width=650&lines=I+design+modern+web+experiences;I+build+responsive+interfaces;Creative+ideas+%E2%80%A2+Clean+code+%E2%80%A2+Meaningful+details" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=900&color=35C6B3&center=true&vCenter=true&width=650&lines=I+design+modern+web+experiences;I+build+responsive+interfaces;Creative+ideas+%E2%80%A2+Clean+code+%E2%80%A2+Meaningful+details" alt="Typing introduction" />
 
 <br/>
 
-<a href="https://github.com/tahminaakrami"><img src="https://img.shields.io/badge/GITHUB-171326?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/tahmina-akrami-570622425"><img src="https://img.shields.io/badge/LINKEDIN-6B4A91?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:tahminaakrami132@gmail.com"><img src="https://img.shields.io/badge/EMAIL-A783D0?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/tahminaakrami"><img src="https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tahmina-akrami-570622425"><img src="https://img.shields.io/badge/LINKEDIN-176B70?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:tahminaakrami132@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D5A95F?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=tahminaakrami&label=PROFILE+VIEWS&color=8B65B5&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=tahminaakrami&label=PROFILE+VIEWS&color=168F88&style=flat-square" />
 
 </div>
 
@@ -77,7 +77,7 @@ I combine technical curiosity with visual creativity, thoughtful communication, 
 
 <br/><br/>
 
-<img width="82%" src="https://github-readme-tech-stack.vercel.app/api/cards?title=My%20Technology%20Stack&align=center&fontSize=20&titleColor=ffffff&line1=HTML5,html5,E34F26;CSS3,css3,1572B6;JavaScript,javascript,F7DF1E;&line2=Bootstrap,bootstrap,7952B3;React,react,61DAFB;Figma,figma,F24E1E;&line3=Git,git,F05032;GitHub,github,ffffff;VS%20Code,vscode,007ACC;&bg=171326&border=5B3A83" />
+<img width="82%" src="https://github-readme-tech-stack.vercel.app/api/cards?title=My%20Technology%20Stack&align=center&fontSize=20&titleColor=ffffff&line1=HTML5,html5,E34F26;CSS3,css3,1572B6;JavaScript,javascript,F7DF1E;&line2=Bootstrap,bootstrap,D5A95F;React,react,61DAFB;Figma,figma,F24E1E;&line3=Git,git,F05032;GitHub,github,ffffff;VS%20Code,vscode,007ACC;&bg=101827&border=147D78" />
 
 </div>
 
@@ -101,7 +101,7 @@ A colorful floral website celebrating nature and beautiful design.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/The-World-of-Flowers/"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/The-World-of-Flowers/"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 <td width="33%" valign="top">
@@ -112,7 +112,7 @@ A fresh, modern website concept with a clean visual style.
 
 `HTML` `CSS` `JavaScript` `Bootstrap`
 
-<a href="https://tahminaakrami.github.io/Everygreen-Studio/"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/Everygreen-Studio/"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 <td width="33%" valign="top">
@@ -123,7 +123,7 @@ An elegant digital wedding invitation with a romantic look.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/wedding-card/"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/wedding-card/"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 </tr>
@@ -136,7 +136,7 @@ A playful online fashion storefront for a younger audience.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/Lulook-Kids-Fashion/"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/Lulook-Kids-Fashion/"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 <td width="33%" valign="top">
@@ -147,7 +147,7 @@ A simple interactive game built with JavaScript logic.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/-rock-paper-scissors/"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/-rock-paper-scissors/"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 <td width="33%" valign="top">
@@ -158,7 +158,7 @@ A website celebrating Afghan carpet craftsmanship and heritage.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/aqcha-afghan-carpets"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/aqcha-afghan-carpets"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 </tr>
@@ -171,7 +171,7 @@ An awareness-focused project encouraging girls’ wellbeing, confidence, and mot
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://tahminaakrami.github.io/girls-mental-health-and-motivation"><img src="https://img.shields.io/badge/VIEW_PROJECT-8B65B5?style=for-the-badge" /></a>
+<a href="https://tahminaakrami.github.io/girls-mental-health-and-motivation"><img src="https://img.shields.io/badge/VIEW_PROJECT-168F88?style=for-the-badge" /></a>
 
 </td>
 </tr>
@@ -179,7 +179,7 @@ An awareness-focused project encouraging girls’ wellbeing, confidence, and mot
 
 <div align="center">
 
-<a href="https://github.com/tahminaakrami?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-171326?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/tahminaakrami?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
@@ -190,19 +190,19 @@ An awareness-focused project encouraging girls’ wellbeing, confidence, and mot
 ### ✦ GITHUB ANALYTICS ✦
 
 <a href="https://github.com/tahminaakrami">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tahminaakrami&show_icons=true&hide_border=true&bg_color=171326&title_color=B99BD8&icon_color=B99BD8&text_color=F7F0E8&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tahminaakrami&show_icons=true&hide_border=true&bg_color=101827&title_color=35C6B3&icon_color=35C6B3&text_color=F7F0E8&rank_icon=github" />
 </a>
 <a href="https://github.com/tahminaakrami">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahminaakrami&layout=compact&hide_border=true&bg_color=171326&title_color=B99BD8&text_color=F7F0E8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahminaakrami&layout=compact&hide_border=true&bg_color=101827&title_color=35C6B3&text_color=F7F0E8" />
 </a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=tahminaakrami&hide_border=true&background=171326&ring=B99BD8&fire=E5B7FF&currStreakLabel=B99BD8&sideLabels=F7F0E8&dates=C9BED8&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img width="75%" src="https://streak-stats.demolab.com?user=tahminaakrami&hide_border=true&background=101827&ring=35C6B3&fire=F2C879&currStreakLabel=35C6B3&sideLabels=F7F0E8&dates=B8C6C9&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tahminaakrami&bg_color=171326&color=F7F0E8&line=B99BD8&point=E5B7FF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tahminaakrami&bg_color=101827&color=F7F0E8&line=35C6B3&point=F2C879&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" />
 
 </div>
 
@@ -253,9 +253,9 @@ Tabesh University
 
 ### ✦ CONNECT WITH ME ✦
 
-<a href="https://github.com/tahminaakrami"><img src="https://img.shields.io/badge/GITHUB-171326?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/tahmina-akrami-570622425"><img src="https://img.shields.io/badge/LINKEDIN-6B4A91?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:tahminaakrami132@gmail.com"><img src="https://img.shields.io/badge/EMAIL-A783D0?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/tahminaakrami"><img src="https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tahmina-akrami-570622425"><img src="https://img.shields.io/badge/LINKEDIN-176B70?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:tahminaakrami132@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D5A95F?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -265,6 +265,6 @@ Tabesh University
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:171326,45:5B3A83,100:B99BD8" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:101827,45:176B70,100:35C6B3" />
 
 </div>
